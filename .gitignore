@@ -1,0 +1,11 @@
+demo/build/
+demo/shots/
+
+# not published
+PRESETS-BRIEF.md
+ALU-V2.md
+I18N.md
+PLAN.md
+SESSION-BRIEF.md
+kit-luecken/
+CLAUDE.md
